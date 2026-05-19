@@ -7,7 +7,7 @@
 static __thread uint64_t endpoint_allocations;
 
 static VALUE
-get_allocation_count() {
+get_allocation_count(VALUE self) {
   return ULL2NUM(endpoint_allocations);
 }
 
